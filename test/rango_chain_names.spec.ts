@@ -166,6 +166,7 @@ describe('rango_chain_names', () => {
     expect(chainIdForRangoName('ARBITRUM')).toBe(42161);
     expect(chainIdForRangoName('BASE')).toBe(8453);
     expect(chainIdForRangoName('LINEA')).toBe(59144);
+    expect(chainIdForRangoName('ROBINHOOD')).toBe(4663);
     expect(chainIdForRangoName('AVAX_CCHAIN')).toBe(43114);
   });
 

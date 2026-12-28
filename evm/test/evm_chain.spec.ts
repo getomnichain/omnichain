@@ -1,4 +1,4 @@
-import { ARBITRUM_CHAIN_ID, Arbitrum } from '../evm_chains.ts';
+import { ALL_DECLARED_EVM_CHAINS, ARBITRUM_CHAIN_ID, Arbitrum, Robinhood } from '../evm_chains.ts';
 import { EvmChain } from '../evm_chain.ts';
 import { ARBITRUM_USDC } from '../evm_tokens.ts';
 import { ChainErrorKinds, isChainError } from '../../errors.ts';
@@ -20,6 +20,17 @@ describe('EvmChain — predefined chains', () => {
     expect(Arbitrum.nativeToken.identifier).toBeUndefined();
     expect(Arbitrum.nativeToken.decimals).toBe(18);
     expect(Arbitrum.nativeToken.isNative()).toBe(true);
+  });
+
+  it('declares Robinhood: chain 4663, native ETH with 18 decimals, in the catalogue', () => {
+    expect(Robinhood.chainId).toBe(4663);
+    expect(Robinhood.name).toBe('Robinhood');
+    expect(Robinhood.blockTimeSeconds).toBe(0.1);
+    expect(Robinhood.explorerBaseUrl).toBe('https://robinhoodchain.blockscout.com');
+    expect(Robinhood.nativeToken.symbol).toBe('ETH');
+    expect(Robinhood.nativeToken.decimals).toBe(18);
+    expect(Robinhood.nativeToken.isNative()).toBe(true);
+    expect(ALL_DECLARED_EVM_CHAINS).toContain(Robinhood);
   });
 });
 

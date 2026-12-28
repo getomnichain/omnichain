@@ -189,7 +189,7 @@ Behavior in v0:
 - **`unregisterChain(id)`** + **`networkTypeRegistrations()`**: escape
   hatch and diagnostics.
 - Chain constructors (`SolanaChain`, `UtxoChain`) self-register in
-  their constructors. `EvmChain` does NOT self-register (its 48
+  their constructors. `EvmChain` does NOT self-register (its 49
   pre-baked entries at module load would otherwise turn a consumer's
   earlier `registerNonEvmChain(sameId, OTHER)` into an unrecoverable
   import-time crash).
