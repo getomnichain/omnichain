@@ -183,6 +183,7 @@ export const CHAIN_ID_ABSTRACT = 2741;
 export const CHAIN_ID_CITREA = 4114;
 export const CHAIN_ID_TEMPO = 4217;
 export const CHAIN_ID_MEGA_ETH = 4326;
+export const CHAIN_ID_ROBINHOOD = 4663;
 export const CHAIN_ID_MANTLE = 5000;
 export const CHAIN_ID_ZETACHAIN = 7000;
 export const CHAIN_ID_BASE = 8453;
@@ -210,7 +211,7 @@ export const CHAIN_ID_AURORA = 1313161554;
  * Sign/family test — returns `true` for any positive integer chainId that
  * isn't a Tron chain. Does NOT assert that the chainId corresponds to a
  * pre-baked `EvmChain`. Consumers wanting a support check should look up the
- * chain in `ALL_DECLARED_EVM_CHAINS` (48 pre-baked chains); the smaller
+ * chain in `ALL_DECLARED_EVM_CHAINS` (49 pre-baked chains); the smaller
  * `ALL_EVM_CHAINS` is the pre-v0 "wired" set of 4 kept for backward compat.
  *
  * **Caveat on all `is*` predicates**: they operate on the immutable Python-

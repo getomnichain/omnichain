@@ -8,6 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.7.7] — 2026-12-28
+
+EVM: Robinhood's chain, as omnichain-py declares it. Additive.
+
+### Added
+
+- **`Robinhood`** (`CHAIN_ID_ROBINHOOD`, 4663): native ETH, 0.1 s blocks, `robinhoodchain.blockscout.com`. It is in `ALL_DECLARED_EVM_CHAINS`, and its RPC URL is read from `ROBINHOOD_RPC_URL` or `EVM_4663_RPC_URL`.
+- Its Rango name: `rangoNameForChainId(4663)` is `ROBINHOOD`, and `chainIdForRangoName('ROBINHOOD')` is 4663.
+
 ## [0.7.6] — 2026-11-17
 
 TON: read a W5 request another party signed, and verify it. Additive.

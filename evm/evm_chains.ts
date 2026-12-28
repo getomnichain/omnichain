@@ -275,6 +275,15 @@ export const MegaETH = new EvmChain({
   nativeTransferGasLimit: 60000,
 });
 
+// impl/evm/chains.py:280-286
+export const Robinhood = new EvmChain({
+  chainId: C.CHAIN_ID_ROBINHOOD,
+  name: 'Robinhood',
+  blockTimeSeconds: 0.1,
+  explorerBaseUrl: 'https://robinhoodchain.blockscout.com',
+  nativeSymbol: 'ETH',
+});
+
 // impl/evm/chains.py:202-208
 export const Mantle = new EvmChain({
   chainId: C.CHAIN_ID_MANTLE,
@@ -512,6 +521,7 @@ export const ALL_DECLARED_EVM_CHAINS: ReadonlyArray<EvmChain> = [
   Soneium,
   Citrea,
   MegaETH,
+  Robinhood,
   Mantle,
   ZetaChain,
   Base,

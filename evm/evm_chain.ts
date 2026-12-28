@@ -256,7 +256,7 @@ export class EvmChain extends Chain {
     this.supports7702 = init.supports7702 ?? false;
     this._nativeToken = EvmToken.native(init.chainId, init.nativeSymbol, init.nativeDecimals ?? 18);
     // NOTE: no `registerNonEvmChain(id, EVM)` call — a module-scope write on
-    // 48 pre-baked chains would let a consumer's earlier
+    // 49 pre-baked chains would let a consumer's earlier
     // `registerNonEvmChain(id, COSMOS)` turn `import '@getomnichain/omnichain'`
     // into a permanently-poisoned module. Conflict detection lives in a
     // single place: `registerNonEvmChain` reads `tryNetworkTypeOf` (which
